@@ -43,7 +43,7 @@
 | Y | 09/11 |  Benedetta Vulcani            |  The Aromatic Universe: PAHs in Cluster and Field Galaxies with JWST                             |  Tong                             | 
 | N | 16/11 |                               |                               |                               |
 | Y | 23/11 |  Rui                            |  Protecting CMB Lensing Bandpowers from Cosmic Birefringence                             |                               |
-| Y | 30/11 |  Danial                             | Light Pollution Mapping: From Policy to Fieldwork                              |                               |
+| Y | 30/11 |  Danial                             | Light Pollution Mapping: From Policy to Fieldwork                              |     Sam                          |
 | Y | 07/12 | Rachel Webster  |  Who own the moon?                             |                               |
 | Y | 14/12 |                               |                               |                               |
 | Y | 21/12 |                               |                               |                               |
